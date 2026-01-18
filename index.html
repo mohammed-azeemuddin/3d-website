@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Monk Fruit — Calm, Modern, Premium</title>
+    <meta
+      name="description"
+      content="A calm, editorial, futuristic single-page experience with subtle motion and a 3D product."
+    />
+  </head>
+  <body>
+    <canvas id="webgl" aria-hidden="true"></canvas>
+
+    <div id="app">
+      <header class="nav">
+        <div class="nav__inner">
+          <a class="brand" href="#top" aria-label="Monk Fruit">
+            <span class="brand__mark"></span>
+            <span class="brand__text">Monk Fruit</span>
+          </a>
+          <nav class="nav__links" aria-label="Primary">
+            <a href="#product">Product</a>
+            <a href="#story">Story</a>
+            <a href="#notes">Notes</a>
+          </nav>
+          <a class="button button--ghost" href="#cta">Get updates</a>
+        </div>
+      </header>
+
+      <main id="top">
+        <section class="hero section">
+          <div class="container hero__grid">
+            <div class="hero__copy">
+              <div class="kicker reveal">Seasonal calm. Modern clarity.</div>
+              <h1 class="title reveal">
+                Monk fruit, distilled into an editorial moment.
+              </h1>
+              <p class="lead reveal">
+                A minimal, premium single-page experience with refined motion and a
+                softly lit 3D cylindrical package that responds to scroll and cursor.
+              </p>
+              <div class="hero__actions reveal">
+                <a class="button" href="#product">Explore</a>
+                <a class="button button--secondary" href="#story">Read the story</a>
+              </div>
+              <div class="meta reveal">
+                <div class="meta__item">
+                  <div class="meta__label">Palette</div>
+                  <div class="meta__value">greens • soft yellows • warm earth</div>
+                </div>
+                <div class="meta__item">
+                  <div class="meta__label">Motion</div>
+                  <div class="meta__value">subtle • smooth • quiet</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero__stage" aria-hidden="true">
+              <div class="stage__hint reveal">
+                <span class="dot"></span>
+                <span>Scroll and move the cursor</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="scroll-indicator" aria-hidden="true">
+            <div class="scroll-indicator__line"></div>
+          </div>
+        </section>
+
+        <section id="product" class="section">
+          <div class="container">
+            <div class="section__header">
+              <h2 class="h2 reveal">A cylindrical package, softly present.</h2>
+              <p class="p reveal">
+                Inspired by monk fruit across seasons: spring greens, late-summer
+                golds, and warm earthy notes. The 3D package stays calm—never flashy.
+              </p>
+            </div>
+
+            <div class="grid grid--3">
+              <div class="card reveal">
+                <div class="card__eyebrow">Finish</div>
+                <div class="card__title">Soft matte with a light sheen</div>
+                <div class="card__text">
+                  Clearcoat and subtle gradients suggest premium material without
+                  glare.
+                </div>
+              </div>
+              <div class="card reveal">
+                <div class="card__eyebrow">Motion</div>
+                <div class="card__title">Scroll-bound, eased rotation</div>
+                <div class="card__text">
+                  The package rotates with smooth interpolation to avoid harsh
+                  transitions.
+                </div>
+              </div>
+              <div class="card reveal">
+                <div class="card__eyebrow">Detail</div>
+                <div class="card__title">Micro-interactions that breathe</div>
+                <div class="card__text">
+                  Hover states, focus rings, and gentle reveals keep things calm and
+                  editorial.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="story" class="section section--tint">
+          <div class="container two-col">
+            <div>
+              <h2 class="h2 reveal">Editorial, futuristic, minimal.</h2>
+              <p class="p reveal">
+                The layout stays quiet: generous spacing, crisp type, and a palette
+                that shifts like seasons. Motion is refined—more breath than bounce.
+              </p>
+              <p class="p reveal">
+                The 3D package is not a gimmick; it’s a calm anchor that adds depth
+                without noise.
+              </p>
+            </div>
+            <div class="notes reveal">
+              <div class="note">
+                <div class="note__title">Spring</div>
+                <div class="note__text">cool greens + soft light</div>
+              </div>
+              <div class="note">
+                <div class="note__title">Harvest</div>
+                <div class="note__text">gentle gold + warm earth</div>
+              </div>
+              <div class="note">
+                <div class="note__title">Winter</div>
+                <div class="note__text">deep olive + quiet contrast</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="notes" class="section">
+          <div class="container">
+            <div class="section__header">
+              <h2 class="h2 reveal">Notes that feel clean and premium.</h2>
+              <p class="p reveal">
+                Minimal copy. Considered hierarchy. A tactile, calm interface that
+                performs well.
+              </p>
+            </div>
+
+            <div class="grid grid--2">
+              <div class="panel reveal">
+                <div class="panel__title">Typography</div>
+                <div class="panel__text">
+                  Wide letter spacing for labels, a crisp editorial headline, and a
+                  restrained rhythm in body copy.
+                </div>
+              </div>
+              <div class="panel reveal">
+                <div class="panel__title">Interaction</div>
+                <div class="panel__text">
+                  Cursor parallax on desktop, scroll-based rotation everywhere, and
+                  reduced-motion support by default.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="cta" class="section section--cta">
+          <div class="container cta">
+            <div class="cta__copy">
+              <h2 class="h2 reveal">Quietly futuristic. Ready for production.</h2>
+              <p class="p reveal">
+                Smooth, responsive, and performance-conscious. Built as a single-page
+                experience with refined motion.
+              </p>
+            </div>
+            <form class="cta__form reveal" autocomplete="on">
+              <label class="sr-only" for="email">Email</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="Email address"
+                inputmode="email"
+                required
+              />
+              <button class="button" type="submit">Notify me</button>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="container footer__inner">
+          <div class="footer__left">© <span id="year"></span> Monk Fruit</div>
+          <div class="footer__right">
+            <a href="#top">Back to top</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
+
